@@ -20,8 +20,8 @@
   - Template contains placeholder blocks with various styling options
 
 ## Environments
-- Preview: http://main--refdemoeds--aemxsc.aem.page/
-- Live: http://main--refdemoeds--aemxsc.aem.live/
+- Preview: https://main--dz-wknd--dzepeda601.aem.page/
+- Live: https://main--dz-wknd--dzepeda601.aem.live/
 
 ## Documentation
 [Ref Demo 2.0](https://adobe.com/go/refdemo) 
